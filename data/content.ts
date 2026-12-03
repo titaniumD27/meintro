@@ -130,7 +130,7 @@ export const personal = {
     sibling: [
       ['Name', 'Asma Ul Husna'],
       ['Relationship', 'Younger Sister'],
-      ['Current Status', 'College Student'],
+      ['Current Status', 'College Student(Mirpur Bangla College)'],
     ],
     siblingNote: 'I have one sibling, a younger sister who is currently pursuing her education.',
     guardians: [
